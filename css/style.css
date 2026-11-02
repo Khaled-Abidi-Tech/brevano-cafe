@@ -1,0 +1,705 @@
+/* Styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #352b24;
+    background-color: #fbf8f0;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: Georgia, serif;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #762f2b;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: all 1s ease;
+}
+
+a:hover {
+    color: #762f2b;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.btn {
+    display: inline;
+    background-color: #762f2b;
+    color: #fffdf8;
+    padding: 12px 30px;
+    font-weight: 500;
+    border: none;
+    text-align: center;
+    border-radius: 0.2rem;
+    transition: all 1s ease;
+}
+
+.btn:hover {
+    background-color: #4d211f;
+    color: #fffdf8;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.section-title p {
+    color: #6a5a4d;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* En-tete */
+header {
+    background-color: #fbf8f0;
+    border-bottom: 3px solid #a45b3c;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .site-name {
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #762f2b;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #762f2b;
+    text-decoration: underline;
+}
+
+/* Banniere */
+.hero {
+    position: relative;
+    min-height: 76vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('../assets/cafe.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #fffdf8;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    max-width: 1200px;
+    width: 90%;
+    transform: translate(-50%, -50%);
+    padding: 0 20px;
+}
+
+.hero-content h1,
+.hero-content h2 {
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 3.8rem;
+    margin-bottom: 1.5rem;
+    color: #fffdf8;
+}
+
+.hero-content p {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.hero .btn {
+    font-size: 1.1rem;
+    padding: 15px 40px;
+}
+
+/* Cafes en vedette */
+.featured-brews {
+    padding: 5rem 0;
+    background-color: #f8f3e9;
+}
+
+.brews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.brew-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #fffdf8;
+    border: 1px solid #d8c8b7;
+    border-radius: 0.2rem;
+    transition: all 1s ease;
+}
+
+.brew-card:hover {
+    border-color: #762f2b;
+}
+
+.brew-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.brew-info {
+    flex: 1;
+    padding: 1.5rem;
+}
+
+.brew-info h3 {
+    margin-bottom: 0.5rem;
+}
+
+.brew-info p {
+    color: #6a5a4d;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #762f2b;
+}
+
+/* Services */
+.services {
+    padding: 5rem 0;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.service-card {
+    background-color: #fffdf8;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    border: 1px solid #e6d9c6;
+    border-radius: 0.2rem;
+    transition: all 1s ease;
+}
+
+.service-card:hover {
+    border-color: #762f2b;
+}
+
+.service-card h3 {
+    margin-bottom: 1rem;
+}
+
+/* Nouvelles du cafe */
+.newsletter {
+    padding: 5rem 0;
+    background-color: #4d211f;
+    color: #fffdf8;
+    text-align: center;
+}
+
+.newsletter-content h2 {
+    color: #fffdf8;
+    margin-bottom: 1rem;
+}
+
+.newsletter-content p {
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.newsletter-content .btn {
+    background-color: #fffdf8;
+    color: #762f2b;
+}
+
+.newsletter-content .btn:hover {
+    background-color: #f3ead8;
+    color: #4d211f;
+}
+
+/* Titre de page */
+.page-header {
+    padding: 4rem 0;
+    background-image: url('../assets/cafe.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: #fffdf8;
+}
+
+.page-header h1 {
+    font-size: 3rem;
+    color: #fffdf8;
+    margin-bottom: 1rem;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Histoire du cafe */
+.story {
+    padding: 5rem 0;
+}
+
+.story-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.story-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.2rem;
+}
+
+.story-text h2 {
+    margin-bottom: 1.5rem;
+}
+
+.story-text p {
+    margin-bottom: 1.5rem;
+}
+
+/* Valeurs */
+.mission-values {
+    padding: 5rem 0;
+    background-color: #f8f3e9;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.value-card {
+    background-color: #fffdf8;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    border: 1px solid #d8c8b7;
+    border-radius: 0.2rem;
+}
+
+.value-card h3 {
+    margin-bottom: 1rem;
+}
+
+/* Preparation du cafe */
+.brewing-process {
+    padding: 5rem 0;
+}
+
+.process-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.process-step {
+    background-color: #fffdf8;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    border: 1px solid #d8c8b7;
+    border-radius: 0.2rem;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 1rem;
+    background-color: #762f2b;
+    color: #fffdf8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.process-step h3 {
+    margin-bottom: 1rem;
+}
+
+/* Equipe */
+.team {
+    padding: 5rem 0;
+    background-color: #f8f3e9;
+}
+
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.team-member {
+    width: 100%;
+    max-width: 25rem;
+    background-color: #fffdf8;
+    text-align: center;
+    border: 1px solid #d8c8b7;
+    border-radius: 0.2rem;
+}
+
+.team-member img {
+    width: 100%;
+    height: auto;
+}
+
+.team-member h3 {
+    margin: 1.5rem 0 0.5rem;
+}
+
+.team-member span {
+    color: #762f2b;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.team-member p {
+    padding: 0 1.5rem 1.5rem;
+}
+
+/* Filtres du menu */
+.menu-controls {
+    margin-bottom: 3rem;
+    padding: 1.5rem;
+    background-color: #fffdf8;
+    border: 1px solid #e6d9c6;
+    border-radius: 0.2rem;
+}
+
+.filter-section h3 {
+    margin-bottom: 1rem;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 20px;
+    background-color: #f8f3e9;
+    border: 1px solid #e6d9c6;
+    transition: all 1s ease;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: #762f2b;
+    color: #fffdf8;
+}
+
+/* Categories du menu */
+.menu-category {
+    margin-bottom: 4rem;
+}
+
+.category-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #a45b3c;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    background-color: #fffdf8;
+    border: 1px solid #d8c8b7;
+    border-radius: 0.2rem;
+}
+
+.menu-item:hover {
+    border-color: #762f2b;
+}
+
+.item-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.item-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+
+.item-info h3 {
+    margin-bottom: 0.5rem;
+}
+
+.item-info p {
+    color: #6a5a4d;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.item-price {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 1rem;
+}
+
+/* Contact */
+.contact {
+    padding: 5rem 0;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.contact-info h2 {
+    margin-bottom: 1.5rem;
+}
+
+.contact-info > p {
+    margin-bottom: 2rem;
+}
+
+.contact-method {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.contact-method h3 {
+    margin-bottom: 0.5rem;
+}
+
+.contact-method p {
+    margin-bottom: 0.3rem;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.hours-table th,
+.hours-table td {
+    padding: 0.5rem;
+    border-bottom: 1px solid #e6d9c6;
+}
+
+.hours-table th {
+    color: #762f2b;
+}
+
+.socials h3 {
+    margin-bottom: 1rem;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #762f2b;
+    color: #fffdf8;
+    border-radius: 0.2rem;
+}
+
+.social-icons a:hover {
+    background-color: #4d211f;
+}
+
+.contact-form {
+    background-color: #fffdf8;
+    padding: 2.5rem;
+    border: 1px solid #d8c8b7;
+    border-radius: 0.2rem;
+}
+
+.contact-form h2 {
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e6d9c6;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form .btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+}
+
+/* Adresse du cafe */
+.map {
+    padding: 5rem 0;
+    background-color: #f8f3e9;
+}
+
+.map h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* Pied de page */
+footer {
+    background-color: #762f2b;
+    color: #fffdf8;
+    padding: 4rem 0 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.footer-section .logo {
+    margin-bottom: 1.5rem;
+}
+
+.footer-section .logo h2 {
+    color: #fffdf8;
+}
+
+.footer-section p {
+    margin-bottom: 1.5rem;
+}
+
+.footer-section h3 {
+    color: #fffdf8;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-section ul li a:hover {
+    color: #f3ead8;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #a45b3c;
+}
+
+.footer-bottom a {
+    color: #f3ead8;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
