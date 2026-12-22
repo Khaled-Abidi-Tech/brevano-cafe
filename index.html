@@ -3,161 +3,382 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cafe Ben Yedder - Cafe torrefie a Tunis</title>
+    <meta name="theme-color" content="#3a241b">
+    <meta name="description" content="BRÉVANO, concept de café montréalais : cafés, gâteaux, mille-feuille, glaces et jus, avec des prix affichés en dollars canadiens.">
+    <meta property="og:title" content="BRÉVANO — Café &amp; douceurs">
+    <meta property="og:description" content="Une expérience premium de café et de douceurs pensée à Montréal, en dollars canadiens.">
+    <meta property="og:type" content="website">
+    <title>BRÉVANO — Café &amp; douceurs</title>
+    <link rel="preload" href="assets/images/gateau-chocolat-fraises.jpg" as="image">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/main.js" defer></script>
 </head>
-<body>
-    <!-- En-tete -->
-    <header>
-        <div class="container">
-            <div class="logo">
-                
-                <span class="site-name">Cafe Ben Yedder</span>
+<body data-asset-prefix="">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span class="topbar-note">Projet web de présentation — informations publiques, prix transparents.</span>
+            <div class="topbar-meta">
+                <span>
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.2 7-12A7 7 0 0 0 5 9c0 6.8 7 12 7 12Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+                    Vieux-Montréal, Québec
+                </span>
+                <span>
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.3 3.8 10.7 9l-2.3 1.8a15.4 15.4 0 0 0 4.8 4.8l1.8-2.3 5.2 2.4-.7 3.4c-.2 1-1.2 1.7-2.2 1.5C10.2 19.3 4.7 13.8 3.4 6.7c-.2-1 .5-2 1.5-2.2l3.4-.7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+                    <a href="tel:+15145550188">+1 514 555-0188</a>
+                </span>
             </div>
-            <nav aria-label="Navigation principale">
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="BRÉVANO — Accueil">
+                <span class="brand-mark" aria-hidden="true">BR</span>
+                <span>
+                    <span class="brand-name">BRÉVANO</span>
+                    <span class="brand-note">Café &amp; douceurs</span>
+                </span>
+            </a>
+
+            <nav class="site-nav" id="site-mobile-menu" aria-label="Navigation principale">
                 <ul>
-                    <li><a href="index.html">Accueil</a></li>
-                    <li><a href="pages/about.html">A propos</a></li>
-                    <li><a href="pages/menu.html">Menu</a></li>
+                    <li><a href="index.html" aria-current="page">Accueil</a></li>
+                    <li><a href="pages/about.html">Notre histoire</a></li>
+                    <li><a href="pages/menu.html">Cafés &amp; douceurs</a></li>
                     <li><a href="pages/contact.html">Contact</a></li>
                 </ul>
             </nav>
+
+            <div class="header-actions">
+                <button class="order-button" type="button" data-order-open aria-label="Ouvrir ma sélection">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 8.5h11l1 11h-13l1-11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                    <span>Ma sélection</span>
+                    <span class="order-count" data-order-count>0</span>
+                </button>
+                <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-mobile-menu" aria-label="Ouvrir le menu">
+                    <span class="menu-toggle-lines"></span>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main>
-        <!-- Banniere -->
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Un savoir-faire du cafe depuis 1888</h1>
-                <p>A Tunis, la famille Ben Yedder torrefie le cafe depuis des generations.</p>
-                <a href="pages/menu.html" class="btn">Voir le menu</a>
-            </div>
-        </section>
-
-        <!-- Nos cafes -->
-        <section class="featured-brews">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Du cafe choisi pour chaque tasse</h2>
-                    <p>Un cafe torrefie, prepare a Tunis et servi selon vos envies.</p>
+    <main id="contenu">
+        <section class="home-hero">
+            <div class="container hero-grid">
+                <div class="hero-copy" data-reveal>
+                    <span class="eyebrow">Un goût tunisien, une pause de caractère</span>
+                    <h1>Le café qui <em>accompagne</em> vos plus beaux moments.</h1>
+                    <p>Un concept montréalais qui réunit cafés de caractère, gâteaux généreux et jus frais, avec une carte claire affichée en dollars canadiens.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="pages/menu.html">
+                            Explorer les douceurs
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <a class="button button-outline" href="pages/contact.html">Trouver la boutique</a>
+                    </div>
+                    <div class="hero-note">
+                        <span class="hero-note-icon">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 3 2.6 5.4 6 .8-4.3 4.2 1 6-5.3-2.9-5.3 2.9 1-6-4.3-4.2 6-.8L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span><strong>Prix sans surprise</strong>Les tarifs non confirmés sont clairement signalés.</span>
+                    </div>
                 </div>
-                <div class="brews-grid">
-                    <div class="brew-card">
-                        <img src="assets/espresso.jpg" alt="Espresso">
-                        <div class="brew-info">
-                            <h3>Espresso classique</h3>
-                            <p>Un cafe intense et bien equilibre</p>
-                            <span class="price">3,500 DT</span>
-                        </div>
+
+                <div class="hero-visual" data-reveal>
+                    <div class="hero-image-frame">
+                        <img src="assets/images/gateau-chocolat-fraises.jpg" alt="Part de gâteau au chocolat décorée d'une fraise">
                     </div>
-                    <div class="brew-card">
-                        <img src="assets/cappuccino.jpg" alt="Cappuccino">
-                        <div class="brew-info">
-                            <h3>Cappuccino onctueux</h3>
-                            <p>Une mousse legere et un espresso fort</p>
-                            <span class="price">4,250 DT</span>
-                        </div>
+                    <div class="hero-badge" aria-label="BRÉVANO, café et douceurs">
+                        <span><strong>BR</strong>Café<br>&amp; douceurs</span>
                     </div>
-                    <div class="brew-card">
-                        <img src="assets/espresso.jpg" alt="Cafe turc">
-                        <div class="brew-info">
-                            <h3>Cafe turc</h3>
-                            <p>Un cafe fort, a prendre le temps de deguster</p>
-                            <span class="price">3,500 DT</span>
-                        </div>
-                    </div>
-                    <div class="brew-card">
-                        <img src="assets/latte.jpg" alt="Latte">
-                        <div class="brew-info">
-                            <h3>Latte maison</h3>
-                            <p>Un latte au lait onctueux</p>
-                            <span class="price">4,500 DT</span>
-                        </div>
+                    <div class="hero-caption">
+                        <img src="assets/images/millefeuille.jpg" alt="">
+                        <span>
+                            <strong>La pause gourmande</strong>
+                            <span>Mille-feuille, gâteau ou glace — photo d'illustration réelle.</span>
+                        </span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Services -->
-        <section class="services">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Une pause a la tunisienne</h2>
-                    <p>Du cafe, quelque chose de bon a grignoter et le plaisir de prendre son temps.</p>
+        <section class="proof-strip" aria-label="Repères de la maison">
+            <div class="container proof-grid">
+                <div class="proof-item">
+                    <span class="proof-icon">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c4.4-2.2 6.5-5.6 6.5-10.2A6.5 6.5 0 0 0 5.5 11C5.5 15.4 7.6 18.8 12 21Z" stroke="currentColor" stroke-width="1.6"/><path d="M12 17c-1.2-3-.8-6 1-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    </span>
+                    <span><strong>Une carte généreuse</strong><span>Cafés, pâtisseries, glaces et fraîcheurs</span></span>
                 </div>
-                <div class="services-grid">
-                    <div class="service-card">
-                        
-                        <h3>Cafe turc</h3>
-                        <p>Un cafe intense, servi bien chaud.</p>
-                    </div>
-                    <div class="service-card">
-                        
-                        <h3>Un moment tranquille</h3>
-                        <p>Une table, une boisson chaude et une pause sans se presser.</p>
-                    </div>
-                    <div class="service-card">
-                        
-                        <h3>The a la menthe</h3>
-                        <p>Une boisson chaude a partager autour de la table.</p>
-                    </div>
-                    <div class="service-card">
-                        
-                        <h3>Douceurs</h3>
-                        <p>Une petite gourmandise pour accompagner le cafe.</p>
+                <div class="proof-item">
+                    <span class="proof-icon">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 20h14M7 20V8l5-4 5 4v12M9.5 11h5M9.5 14h5M9.5 17h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                    <span><strong>Prix en dollars canadiens</strong><span>Les conversions et repères restent signalés</span></span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-icon">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 19.5h12v-13H6v13Zm3-13V3.8M15 6.5V3.8M6 10h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M9 13h2m2 0h2m-6 3h2m2 0h2" stroke="currentColor" stroke-width="1.6"/></svg>
+                    </span>
+                    <span><strong>Horaires de démonstration</strong><span>Lun–sam 07 h–22 h, dimanche 08 h–22 h</span></span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-icon">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9h14v5a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6V9Zm14 2h1.5a2.5 2.5 0 0 1 0 5H18M7 5c1-1.3 1-2.3 0-3m4 3c1-1.3 1-2.3 0-3m4 3c1-1.3 1-2.3 0-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                    <span><strong>Au Vieux-Montréal</strong><span>Adresse et téléphone de démonstration</span></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container intro-grid">
+                <div class="intro-images" data-reveal>
+                    <figure class="intro-image-main">
+                        <img src="assets/interieur.jpg" alt="Ambiance chaleureuse de café, photo d'illustration">
+                    </figure>
+                    <figure class="intro-image-small">
+                        <img src="assets/espresso.jpg" alt="Tasse d'espresso">
+                    </figure>
+                </div>
+                <div class="intro-copy" data-reveal>
+                    <span class="eyebrow">Une maison, un rituel</span>
+                    <h2>Un café de caractère, au rythme de Montréal.</h2>
+                    <p>BRÉVANO est un concept de café urbain imaginé pour présenter une expérience gourmande complète : le café au centre, puis une douceur, une glace ou une boisson fraîche.</p>
+                    <p>La direction artistique mêle chaleur tunisienne et modernité montréalaise, avec une information claire : chaque photo est réelle, chaque prix est identifié, et les éléments fictifs sont annoncés.</p>
+                    <div class="signature-line"><strong>Un nouvel art de prendre son temps.</strong></div>
+                    <a class="text-link" href="pages/about.html">
+                        Découvrir l'histoire
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-tint">
+            <div class="container">
+                <div class="section-heading centered" data-reveal>
+                    <span class="eyebrow">La sélection gourmande</span>
+                    <h2>Le plaisir se choisit à la carte.</h2>
+                    <p>Gâteaux, mille-feuille, tiramisu, glace et références de jus Bariolo Tunisie : des photos réelles pour vous inspirer. Le tarif et la disponibilité sont confirmés directement auprès de la boutique concernée.</p>
+                </div>
+
+                <div class="product-grid featured-four">
+                    <article class="product-card" data-reveal>
+                        <div class="product-media">
+                            <img src="assets/images/millefeuille.jpg" alt="Mille-feuille à la crème surmonté de meringue" loading="lazy">
+                            <span class="product-tag">Nouveau</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="millefeuille" data-product-name="Mille-feuille" data-product-category="Pâtisserie" data-product-image="assets/images/millefeuille.jpg" data-product-description="Pâte feuilletée croustillante, crème onctueuse et finition délicate. Photo d'illustration réelle ; recette et disponibilité à confirmer en boutique." aria-label="Voir le mille-feuille">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Pâtisserie</span>
+                            <h3>Mille-feuille</h3>
+                            <p>Des feuilles croustillantes, une crème généreuse et une pause toute en finesse.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Appeler pour confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="millefeuille" data-product-name="Mille-feuille" data-product-category="Pâtisserie" data-product-image="assets/images/millefeuille.jpg" data-product-description="Pâte feuilletée croustillante, crème onctueuse et finition délicate." aria-label="Ajouter le mille-feuille">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-reveal>
+                        <div class="product-media">
+                            <img src="assets/images/glace-vanille.jpg" alt="Cône de glace vanille" loading="lazy">
+                            <span class="product-tag">Fraîcheur</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="glace-vanille" data-product-name="Glace vanille" data-product-category="Glace" data-product-image="assets/images/glace-vanille.jpg" data-product-description="Une glace douce à la vanille, présentée en cornet. Photo d'illustration réelle ; parfums, format et disponibilité à confirmer en boutique." aria-label="Voir la glace vanille">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Glace</span>
+                            <h3>Glace vanille</h3>
+                            <p>Une douceur fraîche et simple, idéale pour accompagner une promenade au Vieux-Montréal.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Parfums à confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="glace-vanille" data-product-name="Glace vanille" data-product-category="Glace" data-product-image="assets/images/glace-vanille.jpg" data-product-description="Une glace douce à la vanille, présentée en cornet." aria-label="Ajouter la glace vanille">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-reveal>
+                        <div class="product-media">
+                            <img src="assets/images/tiramisu.jpg" alt="Tiramisu crémeux en verrine" loading="lazy">
+                            <span class="product-tag">Gourmand</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="tiramisu-verrine" data-product-name="Tiramisu verrine" data-product-category="Dessert" data-product-image="assets/images/tiramisu.jpg" data-product-description="Une présentation généreuse en verrine avec des couches crémeuses. Photo d'illustration réelle ; recette et disponibilité à confirmer." aria-label="Voir le tiramisu">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Dessert</span>
+                            <h3>Tiramisu verrine</h3>
+                            <p>Crème, douceur et contraste : une fin de pause élégante et réconfortante.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Disponibilité à confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="tiramisu-verrine" data-product-name="Tiramisu verrine" data-product-category="Dessert" data-product-image="assets/images/tiramisu.jpg" data-product-description="Une présentation généreuse en verrine avec des couches crémeuses." aria-label="Ajouter le tiramisu">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-reveal>
+                        <div class="product-media">
+                            <img src="assets/images/smoothie-bariolo-inspiration.jpg" alt="Smoothie banane, photo d'illustration" loading="lazy">
+                            <span class="product-tag">Bariolo Tunisie</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="smoothie-bariolo" data-product-name="Smoothie — inspiration Bariolo" data-product-category="Jus frais" data-product-image="assets/images/smoothie-bariolo-inspiration.jpg" data-product-description="Bariolo Juices est présenté à Tunisia Mall avec des jus frais, smoothies et milk-shakes. Cette photo est illustrative, sans revendication de partenariat ni de disponibilité chez BRÉVANO." aria-label="Voir la référence de jus Bariolo">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Référence tunisienne</span>
+                            <h3>Jus frais Bariolo</h3>
+                            <p>Jus vitaminés, smoothies et milk-shakes repérés à Tunisia Mall, sans faux partenariat.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Référence externe<span>Disponibilité à confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="smoothie-bariolo" data-product-name="Smoothie — inspiration Bariolo" data-product-category="Jus frais" data-product-image="assets/images/smoothie-bariolo-inspiration.jpg" aria-label="Ajouter une référence de jus Bariolo">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="photo-note">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 10v6m0-9h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    Les photographies illustrent les catégories, sans prétendre montrer le comptoir réel de la boutique. Sources et auteurs : <a href="pages/credits.html">crédits photos</a>.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="editorial-banner" data-reveal>
+                    <div class="editorial-content">
+                        <span class="eyebrow">Votre prochaine pause</span>
+                        <h2>Un café, une douceur, et le temps de profiter.</h2>
+                        <p>Composez une liste, vérifiez les produits disponibles, puis appelez la boutique. Pas de fausse promesse, pas de prix inventé : juste une préparation de visite claire et utile.</p>
+                        <div class="hero-actions">
+                            <a class="button button-light" href="pages/menu.html">Composer ma sélection</a>
+                            <a class="button button-outline" href="pages/contact.html">Voir les contacts de démonstration</a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Une pause a Tunis -->
-        <section class="newsletter">
+        <section class="section section-tint">
             <div class="container">
-                <div class="newsletter-content">
-                    <h2>On vous garde une place</h2>
-                    <p>Passez au cafe pour boire un verre et profiter d'un moment au calme.</p>
-                    <a href="pages/contact.html" class="btn">Nous trouver</a>
+                <div class="section-heading" data-reveal>
+                    <span class="eyebrow">La pause BRÉVANO</span>
+                    <h2>Simple, généreuse, tuniso-montréalaise.</h2>
+                    <p>Trois bonnes raisons de garder le café au centre d'un moment sans se presser.</p>
+                </div>
+                <div class="experience-grid">
+                    <article class="experience-card" data-reveal>
+                        <span class="number">01</span>
+                        <h3>Choisir son café</h3>
+                        <p>Une gamme présentée clairement, avec les repères en CAD et leur taux de conversion affichés.</p>
+                    </article>
+                    <article class="experience-card" data-reveal>
+                        <span class="number">02</span>
+                        <h3>Ajouter une douceur</h3>
+                        <p>Gâteau, tiramisu, mille-feuille ou glace pour compléter la pause selon le jour.</p>
+                    </article>
+                    <article class="experience-card" data-reveal>
+                        <span class="number">03</span>
+                        <h3>Confirmer avant publication</h3>
+                        <p>Les prix et coordonnées réels devront remplacer les données de démonstration avant toute ouverture.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="visit-card" data-reveal>
+                    <div class="visit-copy">
+                        <span class="eyebrow">Passer nous voir</span>
+                        <h2>Le Vieux-Montréal vous inspire.</h2>
+                        <p>Préparez votre sélection sur le site, puis remplacez les coordonnées de démonstration par celles de votre future boutique.</p>
+                        <div class="visit-details">
+                            <div class="visit-detail">
+                                <strong>Adresse</strong>
+                                <span>Vieux-Montréal, Québec · démo</span>
+                            </div>
+                            <div class="visit-detail">
+                                <strong>Téléphone</strong>
+                                <a href="tel:+15145550188">+1 514 555-0188</a>
+                            </div>
+                            <div class="visit-detail">
+                                <strong>Lundi — samedi</strong>
+                                <span>07 h 00 — 22 h 00 · démo</span>
+                            </div>
+                            <div class="visit-detail">
+                                <strong>Dimanche</strong>
+                                <span>08 h 00 — 22 h 00 · démo</span>
+                            </div>
+                        </div>
+                        <a class="button button-primary" href="pages/contact.html">Informations pratiques</a>
+                    </div>
+                    <div class="visit-visual">
+                        <img src="assets/images/viennoiseries.jpg" alt="Viennoiseries dorées, photo d'illustration réelle" loading="lazy">
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Pied de page -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <div class="logo">
-                        
-                        <h2>Cafe Ben Yedder</h2>
-                    </div>
-                    <p>Du bon cafe et un accueil chaleureux a Tunis.</p>
-                    
-                </div>
-                <div class="footer-section">
-                    <h3>Liens utiles</h3>
-                    <ul>
-                        <li><a href="index.html">Accueil</a></li>
-                        <li><a href="pages/about.html">A propos</a></li>
-                        <li><a href="pages/menu.html">Menu</a></li>
-                        <li><a href="pages/contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Nous joindre</h3>
-                    <ul>
-                        <li> 12, rue El Jazira, Tunis</li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>A Tunis</h3>
-                    <p>Ouvert du lun au dim, de 07 h a 21 h.</p>
-                </div>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">BR</span>
+                    <span>
+                        <span class="brand-name">BRÉVANO</span>
+                        <span class="brand-note">Café &amp; douceurs</span>
+                    </span>
+                </a>
+                <p>Un concept web indépendant, inspiré de Montréal, de la culture café tunisienne et d'une carte en dollars canadiens.</p>
             </div>
-            <div class="footer-bottom">
-                <p>2027 Cafe Ben Yedder. Site cree pour le cafe.</p>
+            <div>
+                <h2 class="footer-title">Explorer</h2>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="pages/about.html">Notre histoire</a></li>
+                    <li><a href="pages/menu.html">Cafés &amp; douceurs</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="footer-title">La boutique</h2>
+                <ul class="footer-links">
+                    <li><span>Vieux-Montréal, Québec</span></li>
+                    <li><a href="tel:+15145550188">+1 514 555-0188</a></li>
+                    <li><span>bonjour@brevano.example · démo</span></li>
+                    <li><span>Lun–sam : 07 h–22 h · démo</span></li>
+                    <li><span>Dimanche : 08 h–22 h · démo</span></li>
+                </ul>
+            </div>
+            <div class="footer-cta">
+                <h2 class="footer-title">Avant votre visite</h2>
+                <p>Les tarifs et disponibilités des douceurs se confirment directement auprès de la boutique.</p>
+                <a class="button button-primary button-sm" href="pages/menu.html">Préparer ma sélection</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span data-year></span> Projet web réalisé par Khaled Abidi. Site de démonstration, non officiel.</p>
+            <div class="footer-bottom-links">
+                <a href="pages/credits.html">Crédits photos</a>
+                <a href="pages/credits.html">Sources du projet</a>
             </div>
         </div>
     </footer>

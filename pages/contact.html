@@ -3,172 +3,199 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Cafe Ben Yedder</title>
+    <meta name="theme-color" content="#3a241b">
+    <meta name="description" content="Coordonnées de démonstration du concept BRÉVANO à Montréal : téléphone fictif, courriel réservé, horaires et formulaire local.">
+    <title>Contact — BRÉVANO</title>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+    <script src="../js/main.js" defer></script>
 </head>
-<body>
-    <!-- En-tete -->
-    <header>
-        <div class="container">
-            <div class="logo">
-                
-                <span class="site-name">Cafe Ben Yedder</span>
+<body data-asset-prefix="../">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span class="topbar-note">Projet web de présentation — informations publiques, prix transparents.</span>
+            <div class="topbar-meta">
+                <span>Vieux-Montréal, Québec</span>
+                <span><a href="tel:+15145550188">+1 514 555-0188</a></span>
             </div>
-            <nav aria-label="Navigation principale">
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html" aria-label="BRÉVANO — Accueil">
+                <span class="brand-mark" aria-hidden="true">BR</span>
+                <span><span class="brand-name">BRÉVANO</span><span class="brand-note">Café &amp; douceurs</span></span>
+            </a>
+            <nav class="site-nav" id="site-mobile-menu" aria-label="Navigation principale">
                 <ul>
                     <li><a href="../index.html">Accueil</a></li>
-                    <li><a href="about.html">A propos</a></li>
-                    <li><a href="menu.html">Menu</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html">Notre histoire</a></li>
+                    <li><a href="menu.html">Cafés &amp; douceurs</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
                 </ul>
             </nav>
+            <div class="header-actions">
+                <button class="order-button" type="button" data-order-open aria-label="Ouvrir ma sélection">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 8.5h11l1 11h-13l1-11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                    <span>Ma sélection</span><span class="order-count" data-order-count>0</span>
+                </button>
+                <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-mobile-menu" aria-label="Ouvrir le menu"><span class="menu-toggle-lines"></span></button>
+            </div>
         </div>
     </header>
 
-    <main>
-        <!-- Titre de page -->
-        <section class="page-header">
+    <main id="contenu">
+        <section class="page-hero">
+            <img class="page-hero-image" src="../assets/interieur.jpg" alt="Ambiance chaleureuse de café, photo d'illustration">
             <div class="container">
-                <h1>Contact</h1>
-                <p>Projet collegiale insperer du Cafe Ben Yedder.</p>
+                <div class="page-hero-content">
+                    <span class="eyebrow">Vieux-Montréal</span>
+                    <h1>On se retrouve autour d'un café.</h1>
+                    <p>Découvrez le parcours de contact du concept avec des coordonnées clairement marquées comme démonstration.</p>
+                </div>
             </div>
         </section>
 
-        <!-- Contact -->
-        <section class="contact">
-        <div class="container">
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h2>Nous joindre</h2>
-                    <p>Boutique Tunis El Jazira</p>
-                
-                    <div class="contact-method">
-                        
-                        <div>
-                            <h3>Adresse</h3>
-                            <p>12, rue El Jazira, Tunis</p>
-                        </div>
+        <section class="section">
+            <div class="container contact-grid">
+                <div class="contact-intro" data-reveal>
+                    <span class="eyebrow">Nous joindre</span>
+                    <h2>Les bonnes informations, sans faux contact.</h2>
+                    <p>BRÉVANO est un projet de démonstration. L'adresse est indicative, le numéro est fictif et le courriel utilise un domaine réservé aux exemples.</p>
+
+                    <div class="contact-list">
+                        <article class="contact-item">
+                            <span class="contact-item-icon">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.2 7-12A7 7 0 0 0 5 9c0 6.8 7 12 7 12Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+                            </span>
+                            <div><strong>Adresse du concept</strong><span>Vieux-Montréal, Québec · démonstration</span></div>
+                            <button class="icon-button" type="button" data-copy="Vieux-Montréal, Québec" aria-label="Copier l'adresse">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </article>
+                        <article class="contact-item">
+                            <span class="contact-item-icon">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.3 3.8 10.7 9l-2.3 1.8a15.4 15.4 0 0 0 4.8 4.8l1.8-2.3 5.2 2.4-.7 3.4c-.2 1-1.2 1.7-2.2 1.5C10.2 19.3 4.7 13.8 3.4 6.7c-.2-1 .5-2 1.5-2.2l3.4-.7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+                            </span>
+                            <div><strong>Téléphone fictif</strong><a href="tel:+15145550188">+1 514 555-0188</a></div>
+                        </article>
+                        <article class="contact-item">
+                            <span class="contact-item-icon">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </span>
+                            <div><strong>Courriel réservé</strong><span>bonjour@brevano.example · démonstration</span></div>
+                        </article>
                     </div>
 
-                    <div class="contact-method">
-                        
-                        <div>
-                            <h3>Telephone</h3>
-                            <p>+216 71 325 076</p>
-                        </div>
+                    <div class="hours" aria-label="Horaires de la boutique">
+                        <div class="hours-row"><span>Lundi — samedi</span><strong>07 h 00 — 22 h 00</strong></div>
+                        <div class="hours-row"><span>Dimanche</span><strong>08 h 00 — 22 h 00</strong></div>
                     </div>
-
-                    <div class="contact-method">
-                        
-                        <div>
-                            <h3>Courriel</h3>
-                            <p>contact@cafesbenyedder.com.tn</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-method">
-                        
-                        <div>
-                            <h3>Horaires</h3>
-                            <table class="hours-table">
-                                <thead>
-                                    <tr>
-                                        <th scope="col">Jour</th>
-                                        <th scope="col">Horaires</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Du lundi au dimanche</td>
-                                        <td>07 h a 21 h</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
+                    <p class="photo-note">Horaires de démonstration à remplacer par les horaires réels avant publication.</p>
                 </div>
-            
-                <div class="contact-form">
-                    <h2>Formulaire de contact</h2>
-                    <!--Maquette de formulaire : aucun message n'est envoye ni enregistre. -->
-                    <form>
-                        <div class="form-group">
-                            <label for="name">Nom complet</label>
-                            <input type="text" id="name" name="name">
-                        </div>
 
-                        <div class="form-group">
-                            <label for="email">Adresse courriel</label>
-                            <input type="email" id="email" name="email">
+                <div class="contact-form-card" data-reveal>
+                    <h2>Préparer un message</h2>
+                    <p>Le formulaire prépare une copie locale du message. Il ne stocke ni n'envoie de données, car aucune adresse BRÉVANO réelle n'a été fournie.</p>
+                    <form data-contact-form>
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="contact-name">Nom complet</label>
+                                <input type="text" id="contact-name" name="name" autocomplete="name" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="contact-email">Adresse courriel</label>
+                                <input type="email" id="contact-email" name="email" autocomplete="email" required>
+                            </div>
+                            <div class="form-field full">
+                                <label for="contact-subject">Sujet</label>
+                                <select id="contact-subject" name="subject" required>
+                                    <option value="Demande de prix et disponibilité">Prix et disponibilité</option>
+                                    <option value="Question sur les cafés">Question sur les cafés</option>
+                                    <option value="Question sur les douceurs">Question sur les douceurs</option>
+                                    <option value="Demande générale">Demande générale</option>
+                                </select>
+                            </div>
+                            <div class="form-field full">
+                                <label for="contact-message">Votre message</label>
+                                <textarea id="contact-message" name="message" rows="6" placeholder="Bonjour, je souhaite connaître…" required></textarea>
+                            </div>
                         </div>
-
-                        <div class="form-group">
-                            <label for="subject">Sujet</label>
-                            <select id="subject" name="subject">
-                                <option value="general">Question generale</option>
-                                <option value="menu">Question sur le menu</option>
-                                <option value="other">Reclamation</option>
-                            </select>
+                        <div class="form-actions">
+                            <button class="button button-primary" type="submit">Préparer mon message</button>
+                            <p class="form-disclaimer">Le texte est copié localement. Remplacez l'adresse réservée avant tout envoi réel.</p>
                         </div>
-
-                        <div class="form-group">
-                            <label for="message">Votre message</label>
-                            <textarea id="message" name="message" rows="5"></textarea>
-                        </div>
-                        <button type="submit" class="btn" disabled>Soumettre</button>
+                        <p class="form-status" data-form-status aria-live="polite"></p>
+                        <label class="visually-hidden" for="message-preview">Aperçu du message préparé</label>
+                        <textarea class="message-preview" id="message-preview" data-message-preview readonly hidden></textarea>
                     </form>
                 </div>
             </div>
-        </div>
         </section>
 
-        <!-- Adresse du cafe -->
-        <section class="map">
-        <div class="container">
-            <h2>Boutique Tunis El Jazira</h2>
-            <div class="map-container">
-                <p>12, rue El Jazira, Tunis.</p>
+        <section class="section section-tint">
+            <div class="container">
+                <div class="map-card" data-reveal>
+                    <iframe
+                        title="Carte du Vieux-Montréal"
+                        src="https://www.google.com/maps?q=Vieux-Montr%C3%A9al+Qu%C3%A9bec+Canada&amp;output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                    </iframe>
+                    <div class="map-overlay">
+                        <span class="eyebrow">Nous trouver</span>
+                        <h2>Concept BRÉVANO — Vieux-Montréal</h2>
+                        <p>Zone indicative du projet. Aucune adresse commerciale réelle n'est revendiquée.</p>
+                        <a class="button button-primary button-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Vieux-Montr%C3%A9al+Qu%C3%A9bec+Canada" target="_blank" rel="noreferrer">Ouvrir l'itinéraire</a>
+                    </div>
+                </div>
             </div>
-        </div>
         </section>
-
     </main>
 
-    <!-- Pied de page -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <div class="logo">
-                        
-                        <h2>Cafe Ben Yedder</h2>
-                    </div>
-                    <p>Du bon cafe et un accueil chaleureux a Tunis.</p>
-                    
-                </div>
-                <div class="footer-section">
-                    <h3>Liens utiles</h3>
-                    <ul>
-                        <li><a href="../index.html">Accueil</a></li>
-                        <li><a href="about.html">A propos</a></li>
-                        <li><a href="menu.html">Menu</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Nous joindre</h3>
-                    <ul>
-                        <li> 12, rue El Jazira, Tunis</li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>A Tunis</h3>
-                    <p>Ouvert du lun au dim, de 07 h a 21 h.</p>
-                </div>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="../index.html">
+                    <span class="brand-mark" aria-hidden="true">BR</span>
+                    <span><span class="brand-name">BRÉVANO</span><span class="brand-note">Café &amp; douceurs</span></span>
+                </a>
+                <p>Un concept web indépendant, inspiré de Montréal, de la culture café tunisienne et d'une carte en dollars canadiens.</p>
             </div>
-            <div class="footer-bottom">
-                <p>2027 Cafe Ben Yedder. Site cree pour le cafe.</p>
+            <div>
+                <h2 class="footer-title">Explorer</h2>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="about.html">Notre histoire</a></li>
+                    <li><a href="menu.html">Cafés &amp; douceurs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="footer-title">La boutique</h2>
+                <ul class="footer-links">
+                    <li><span>Vieux-Montréal, Québec</span></li>
+                    <li><a href="tel:+15145550188">+1 514 555-0188</a></li>
+                    <li><span>bonjour@brevano.example · démo</span></li>
+                    <li><span>Lun–sam : 07 h–22 h · démo</span></li>
+                    <li><span>Dimanche : 08 h–22 h · démo</span></li>
+                </ul>
+            </div>
+            <div class="footer-cta">
+                <h2 class="footer-title">Besoin d'une réponse ?</h2>
+                <p>Pour un prix ou la disponibilité d'un produit, un appel donne la réponse la plus fiable.</p>
+                <a class="button button-primary button-sm" href="tel:+15145550188">+1 514 555-0188</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span data-year></span> Projet web réalisé par Khaled Abidi. Site de démonstration, non officiel.</p>
+            <div class="footer-bottom-links">
+                <a href="credits.html">Crédits photos</a>
+                <a href="credits.html">Sources du projet</a>
             </div>
         </div>
     </footer>

@@ -3,173 +3,206 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A propos - Cafe Ben Yedder</title>
+    <meta name="theme-color" content="#3a241b">
+    <meta name="description" content="Découvrir le concept BRÉVANO : un café montréalais chaleureux, une carte en CAD et une expérience gourmande illustrée par de vraies photos.">
+    <title>Notre histoire — BRÉVANO</title>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+    <script src="../js/main.js" defer></script>
 </head>
-<body>
-    <!-- En-tete -->
-    <header>
-        <div class="container">
-            <div class="logo">
-                
-                <span class="site-name">Cafe Ben Yedder</span>
+<body data-asset-prefix="../">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span class="topbar-note">Projet web de présentation — informations publiques, prix transparents.</span>
+            <div class="topbar-meta">
+                <span>Vieux-Montréal, Québec</span>
+                <span><a href="tel:+15145550188">+1 514 555-0188</a></span>
             </div>
-            <nav aria-label="Navigation principale">
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html" aria-label="BRÉVANO — Accueil">
+                <span class="brand-mark" aria-hidden="true">BR</span>
+                <span><span class="brand-name">BRÉVANO</span><span class="brand-note">Café &amp; douceurs</span></span>
+            </a>
+            <nav class="site-nav" id="site-mobile-menu" aria-label="Navigation principale">
                 <ul>
                     <li><a href="../index.html">Accueil</a></li>
-                    <li><a href="about.html">A propos</a></li>
-                    <li><a href="menu.html">Nos produits</a></li>
+                    <li><a href="about.html" aria-current="page">Notre histoire</a></li>
+                    <li><a href="menu.html">Cafés &amp; douceurs</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
+            <div class="header-actions">
+                <button class="order-button" type="button" data-order-open aria-label="Ouvrir ma sélection">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 8.5h11l1 11h-13l1-11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                    <span>Ma sélection</span><span class="order-count" data-order-count>0</span>
+                </button>
+                <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-mobile-menu" aria-label="Ouvrir le menu"><span class="menu-toggle-lines"></span></button>
+            </div>
         </div>
     </header>
 
-    <main>
-        <!-- Titre de page -->
-        <section class="page-header">
+    <main id="contenu">
+        <section class="page-hero">
+            <img class="page-hero-image" src="../assets/cafe.jpg" alt="Préparation de café, photo d'illustration">
             <div class="container">
-                <h1>Notre histoire</h1>
-                <p>Projet collegiale inspire par le cafe tunisien.</p>
+                <div class="page-hero-content">
+                    <span class="eyebrow">Un concept montréalais</span>
+                    <h1>Le café réunit.</h1>
+                    <p>BRÉVANO imagine une pause urbaine où les saveurs tunisiennes dialoguent avec l'énergie de Montréal.</p>
+                </div>
             </div>
         </section>
 
-        <!-- Histoire du cafe -->
-        <section class="story">
-        <div class="container">
-            <div class="story-content">
-                <div class="story-text">
-                    <h2>Un cafe au coeur de Tunis</h2>
-                    <p>A Tunis, la famille Ben Yedder torrefie le cafe depuis 1888.</p>
-                    <p>La societe Cafes Ben Yedder a ete fondee en 1934. Son savoir-faire s'est transmis au fil des annees.</p>
-                    <p>Aujourd'hui encore, le cafe se partage autour d'une table, avec un bon accueil et sans se presser.</p>
+        <section class="section">
+            <div class="container story-grid">
+                <div class="story-copy" data-reveal>
+                    <span class="eyebrow">Une identité de marque</span>
+                    <h2>Trois univers, une seule pause.</h2>
+                    <p><strong>BRÉVANO</strong> est un concept de café et de douceurs créé pour ce projet. Son nom, son style et son parcours de visite sont cohérents, mais il ne revendique pas une histoire commerciale réelle.</p>
+                    <p>Le projet associe une esthétique chaleureuse, une carte de produits représentés par de vraies photographies et des prix affichés en <strong>dollars canadiens</strong>.</p>
+                    <p>Les repères tunisiens et la référence Bariolo restent clairement identifiés comme inspirations. L'adresse, le téléphone et les horaires visibles sont des données de démonstration.</p>
+                    <a class="button button-outline" href="menu.html">Découvrir la carte en CAD</a>
                 </div>
-                <div class="story-image">
-                    <img src="../assets/interieur.jpg" alt="Interieur du cafe">
+                <div class="story-photo" data-reveal>
+                    <img src="../assets/interieur.jpg" alt="Intérieur chaleureux de café, photo d'illustration">
+                    <div class="story-stamp" aria-label="BRÉVANO, concept café et douceurs">
+                        <span><strong>BR</strong>Café &amp; douceurs</span>
+                    </div>
                 </div>
             </div>
-        </div>
         </section>
 
-        <!-- Valeurs -->
-        <section class="mission-values">
-        <div class="container">
-            <div class="section-title">
-                <h2>Nos valeurs</h2>
-                <p>Savoir-faire, proximite et service</p>
+        <section class="section section-dark">
+            <div class="container">
+                <div class="section-heading centered" data-reveal>
+                    <span class="eyebrow">Trois gestes</span>
+                    <h2>Une expérience conçue avec clarté.</h2>
+                    <p>BRÉVANO privilégie une carte lisible, des images honnêtes et une présentation adaptée au Québec.</p>
+                </div>
+                <div class="timeline">
+                    <article class="timeline-item" data-reveal>
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <span class="timeline-year">Choisir</span>
+                        <h3>Une carte simple</h3>
+                        <p>Cafés, pâtisseries, glaces et boissons fraîches organisés dans un même parcours.</p>
+                    </article>
+                    <article class="timeline-item" data-reveal>
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <span class="timeline-year">Comprendre</span>
+                        <h3>Des prix en CAD</h3>
+                        <p>Les montants connus sont convertis au taux indiqué ; les prix non sourcés restent à confirmer.</p>
+                    </article>
+                    <article class="timeline-item" data-reveal>
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <span class="timeline-year">Préparer</span>
+                        <h3>Une sélection locale</h3>
+                        <p>Le visiteur compose sa liste sur son appareil, sans commande ni paiement en ligne.</p>
+                    </article>
+                </div>
             </div>
-            <div class="values-grid">
-                <div class="value-card">
-                    
-                    <h3>Savoir-faire</h3>
-                    <p>Une tradition du cafe transmise depuis des generations.</p>
-                </div>
-                <div class="value-card">
-                    
-                    <h3>Proximite</h3>
-                    <p>Le cafe fait partie des habitudes de tous les jours.</p>
-                </div>
-                <div class="value-card">
-                    
-                    <h3>Service</h3>
-                    <p>Un cafe bien prepare et un accueil simple.</p>
-                </div>
-                <div class="value-card">
-                    
-                    <h3>Le cafe tunisien</h3>
-                    <p>Cafe turc, cafe moulu ou espresso : chacun a ses habitudes.</p>
-                </div>
-            </div>
-        </div>
         </section>
 
-        <!-- Preparation du cafe -->
-        <section class="brewing-process">
-        <div class="container">
-            <div class="section-title">
-                <h2>Les classiques du cafe</h2>
-                <p>Du cafe serre au the chaud, chacun choisit sa pause.</p>
+        <section class="section section-tint">
+            <div class="container">
+                <div class="section-heading centered" data-reveal>
+                    <span class="eyebrow">L'esprit de la pause</span>
+                    <h2>Le café comme point de rencontre.</h2>
+                    <p>Quatre principes ont guidé la direction visuelle et éditoriale de ce projet.</p>
+                </div>
+                <div class="values-grid">
+                    <article class="value-card" data-reveal>
+                        <span class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c4.4-2.2 6.5-5.6 6.5-10.2A6.5 6.5 0 0 0 5.5 11C5.5 15.4 7.6 18.8 12 21Z" stroke="currentColor" stroke-width="1.6"/><path d="M12 17c-1.2-3-.8-6 1-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                        </span>
+                        <h3>Respect du produit</h3>
+                        <p>Des photos correspondant réellement aux produits et aucune illustration générée présentée comme une prise de vue du magasin.</p>
+                    </article>
+                    <article class="value-card" data-reveal>
+                        <span class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 3 2.6 5.4 6 .8-4.3 4.2 1 6-5.3-2.9-5.3 2.9 1-6-4.3-4.2 6-.8L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                        </span>
+                        <h3>Présentation premium</h3>
+                        <p>Une direction artistique sobre, une typographie éditoriale et une navigation fluide sur ordinateur comme sur mobile.</p>
+                    </article>
+                    <article class="value-card" data-reveal>
+                        <span class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4 7v5c0 4.8 3.4 7.8 8 9 4.6-1.2 8-4.2 8-9V7l-8-4Z" stroke="currentColor" stroke-width="1.6"/><path d="m8.5 12 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <h3>Prix transparents</h3>
+                        <p>Les références de prix sont sourcées ou signalées comme historiques. Quand une donnée manque, le site le dit simplement.</p>
+                    </article>
+                    <article class="value-card" data-reveal>
+                        <span class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.3 3.8 10.7 9l-2.3 1.8a15.4 15.4 0 0 0 4.8 4.8l1.8-2.3 5.2 2.4-.7 3.4c-.2 1-1.2 1.7-2.2 1.5C10.2 19.3 4.7 13.8 3.4 6.7c-.2-1 .5-2 1.5-2.2l3.4-.7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                        </span>
+                        <h3>Contact direct</h3>
+                        <p>Le téléphone, le courriel et les horaires visibles permettent de confirmer la réalité avant de se déplacer.</p>
+                    </article>
+                </div>
             </div>
-            <div class="process-steps">
-                <div class="process-step">
-                    <div class="step-number">1</div>
-                    
-                    <h3>Cafe direct</h3>
-                    <p>Un espresso court et intense pour commencer la journee.</p>
-                </div>
-                <div class="process-step">
-                    <div class="step-number">2</div>
-                    
-                    <h3>Cafe turc</h3>
-                    <p>Une tasse de cafe au gout prononce, a savourer lentement.</p>
-                </div>
-                <div class="process-step">
-                    <div class="step-number">3</div>
-                    
-                    <h3>The a la menthe</h3>
-                    <p>Une boisson chaude et parfamee, a partager.</p>
-                </div>
-                <div class="process-step">
-                    <div class="step-number">4</div>
-                    
-                    <h3>Petite douceur</h3>
-                    <p>Une gourmandise pour accompagner le cafe ou le the.</p>
-                </div>
-            </div>
-        </div>
         </section>
 
-        <!-- Equipe du projet -->
-        <section class="team">
-        <div class="container">
-            <div class="section-title">
-                <h2>Notre equipe</h2>
-                <p>Les membres du groupe qui ont realise ce site.</p>
-            </div>
-            <div class="team-grid">
-                <div class="team-member">
-                    <h3>Khaled Abidi</h3>
-                    <p>Membre du groupe</p>
+        <section class="section">
+            <div class="container">
+                <div class="project-note" data-reveal>
+                    <div>
+                        <span class="eyebrow">Le projet web</span>
+                        <h2>Une démonstration réalisée par Khaled Abidi.</h2>
+                    </div>
+                    <div>
+                        <p>Ce site est une refonte HTML, CSS et JavaScript réalisée pour le concept BRÉVANO. Il n'établit aucun partenariat avec Bariolo ou les photographes cités.</p>
+                        <p>L'ensemble des interactions est local : recherche, filtres, sélection, aperçu produit, navigation mobile et préparation d'un message.</p>
+                    </div>
                 </div>
             </div>
-        </div>
         </section>
     </main>
-    <!-- Pied de page -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <div class="logo">
-                        
-                        <h2>Cafe Ben Yedder</h2>
-                    </div>
-                    <p>Du bon cafe et un accueil chaleureux a Tunis.</p>
-                    
-                </div>
-                <div class="footer-section">
-                    <h3>Liens utiles</h3>
-                    <ul>
-                        <li><a href="../index.html">Accueil</a></li>
-                        <li><a href="about.html">A propos</a></li>
-                        <li><a href="menu.html">Menu</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Nous joindre</h3>
-                    <ul>
-                        <li> 12, rue El Jazira, Tunis</li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>A Tunis</h3>
-                    <p>Ouvert du lun au dim, de 07 h a 21 h.</p>
-                </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="../index.html">
+                    <span class="brand-mark" aria-hidden="true">BR</span>
+                    <span><span class="brand-name">BRÉVANO</span><span class="brand-note">Café &amp; douceurs</span></span>
+                </a>
+                <p>Un concept web indépendant, inspiré de Montréal, de la culture café tunisienne et d'une carte en dollars canadiens.</p>
             </div>
-            <div class="footer-bottom">
-                <p>2027 Cafe Ben Yedder. Site cree pour le cafe.</p>
+            <div>
+                <h2 class="footer-title">Explorer</h2>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="about.html">Notre histoire</a></li>
+                    <li><a href="menu.html">Cafés &amp; douceurs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="footer-title">La boutique</h2>
+                <ul class="footer-links">
+                    <li><span>Vieux-Montréal, Québec</span></li>
+                    <li><a href="tel:+15145550188">+1 514 555-0188</a></li>
+                    <li><span>bonjour@brevano.example · démo</span></li>
+                    <li><span>Lun–sam : 07 h–22 h · démo</span></li>
+                    <li><span>Dimanche : 08 h–22 h · démo</span></li>
+                </ul>
+            </div>
+            <div class="footer-cta">
+                <h2 class="footer-title">Avant votre visite</h2>
+                <p>Préparez votre sélection puis confirmez le prix et la disponibilité en appelant.</p>
+                <a class="button button-primary button-sm" href="menu.html">Voir le catalogue</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span data-year></span> Projet web réalisé par Khaled Abidi. Site de démonstration, non officiel.</p>
+            <div class="footer-bottom-links">
+                <a href="credits.html">Crédits photos</a>
+                <a href="credits.html">Sources du projet</a>
             </div>
         </div>
     </footer>

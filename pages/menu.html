@@ -3,293 +3,438 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu - Cafe Ben Yedder</title>
+    <meta name="theme-color" content="#3a241b">
+    <meta name="description" content="Catalogue BRÉVANO en dollars canadiens : cafés, gâteaux, mille-feuille, glaces et inspirations de jus Bariolo Tunisie.">
+    <title>Cafés &amp; douceurs — BRÉVANO</title>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+    <script src="../js/main.js" defer></script>
 </head>
-<body>
-    <!-- En-tete -->
-    <header>
-        <div class="container">
-            <div class="logo">
-                
-                <span class="site-name">Cafe Ben Yedder</span>
+<body data-asset-prefix="../">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span class="topbar-note">Projet web de présentation — informations publiques, prix transparents.</span>
+            <div class="topbar-meta">
+                <span>Vieux-Montréal, Québec</span>
+                <span><a href="tel:+15145550188">+1 514 555-0188</a></span>
             </div>
-            <nav aria-label="Navigation principale">
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html" aria-label="BRÉVANO — Accueil">
+                <span class="brand-mark" aria-hidden="true">BR</span>
+                <span>
+                    <span class="brand-name">BRÉVANO</span>
+                    <span class="brand-note">Café &amp; douceurs</span>
+                </span>
+            </a>
+            <nav class="site-nav" id="site-mobile-menu" aria-label="Navigation principale">
                 <ul>
                     <li><a href="../index.html">Accueil</a></li>
-                    <li><a href="about.html">A propos</a></li>
-                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">Notre histoire</a></li>
+                    <li><a href="menu.html" aria-current="page">Cafés &amp; douceurs</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
+            <div class="header-actions">
+                <button class="order-button" type="button" data-order-open aria-label="Ouvrir ma sélection">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 8.5h11l1 11h-13l1-11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                    <span>Ma sélection</span>
+                    <span class="order-count" data-order-count>0</span>
+                </button>
+                <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-mobile-menu" aria-label="Ouvrir le menu">
+                    <span class="menu-toggle-lines"></span>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main>
-        <!-- Titre de page -->
-        <section class="page-header">
+    <main id="contenu">
+        <section class="page-hero">
+            <img class="page-hero-image" src="../assets/images/viennoiseries.jpg" alt="Viennoiseries dorées, photo d'illustration">
             <div class="container">
-                <h1>Notre menu</h1>
-                <p>Prix indicatifs en dinars tunisiens.</p>
+                <div class="page-hero-content">
+                    <span class="eyebrow">Le catalogue</span>
+                    <h1>Cafés, douceurs &amp; fraîcheurs.</h1>
+                    <p>Des références visuelles réelles, les tarifs publics du café et une demande honnête : confirmez toujours le prix et la disponibilité en boutique.</p>
+                </div>
             </div>
         </section>
 
-        <!-- Menu -->
-        <section class="menu">
-        <div class="container">
-            <nav class="menu-controls" aria-label="Categories du menu">
-                <div class="filter-buttons">
-                    <a class="filter-btn" href="#cafe-chaud">Cafe chaud</a>
-                    <a class="filter-btn" href="#cafes-moulus">Nos cafes</a>
-                    <a class="filter-btn" href="#douceurs">Douceurs</a>
-                    <a class="filter-btn" href="#specialites">Specialites tunisiennes</a>
-                </div>
-            </nav>
-
-            <!-- Cafe chaud -->
-            <section class="menu-category" id="cafe-chaud">
-                <h2 class="category-title">Cafe chaud</h2>
-                <div class="menu-grid">
-                    <!-- Produit 1 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/espresso.jpg" alt="Espresso">
-                        </div>
-                        <div class="item-info">
-                            <h3>Espresso classique</h3>
-                            <p>Un espresso intense avec une belle crema</p>
-                            <div class="item-price">
-                                <span class="price">3,500 DT</span>
-                            </div>
-                        </div>
+        <section class="section">
+            <div class="container">
+                <div class="menu-intro">
+                    <div class="section-heading">
+                        <span class="eyebrow">Préparer sa pause</span>
+                        <h2>Choisissez. Filtrez. Appelez.</h2>
+                        <p>Ajoutez des articles à votre sélection. Elle reste sur votre appareil et prépare votre appel ; elle ne confirme ni une commande ni un prix.</p>
                     </div>
-
-                    <!-- Produit 2 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/cappuccino.jpg" alt="Cappuccino">
-                        </div>
-                        <div class="item-info">
-                            <h3>Americano</h3>
-                            <p>Un espresso allonge avec de l'eau chaude</p>
-                            <div class="item-price">
-                                <span class="price">4,000 DT</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Produit 3 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/cappuccino.jpg" alt="Cappuccino">
-                        </div>
-                        <div class="item-info">
-                            <h3>Cappuccino onctueux</h3>
-                            <p>Espresso, lait chaud et une mousse genereuse</p>
-                            <div class="item-price">
-                                <span class="price">4,250 DT</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Produit 4 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/latte.jpg" alt="Latte">
-                        </div>
-                        <div class="item-info">
-                            <h3>Latte maison</h3>
-                            <p>Espresso, lait chaud et une fine mousse</p>
-                            <div class="item-price">
-                                <span class="price">4,500 DT</span>
-                            </div>
-                        </div>
+                    <div class="verified-note">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m7 12 3 3 7-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg>
+                        <span>Les trois repères café sont convertis en CAD au taux indicatif de 1 TND = 0,4651 $ CA le 21 décembre 2026. Ils restent des montants de démonstration à confirmer.</span>
                     </div>
                 </div>
-            </section>
 
-            <!-- Nos cafes -->
-            <section class="menu-category" id="cafes-moulus">
-                <h2 class="category-title">Les cafes Ben Yedder</h2>
-                <div class="menu-grid">
-                    <!-- Produit 5 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/cafe.jpg" alt="Cafe moulu">
-                        </div>
-                        <div class="item-info">
-                            <h3>Cafe moulu - 250 g</h3>
-                            <p>Du cafe a preparer chez soi, comme on l'aime.</p>
-                            <div class="item-price">
-                                <span class="price">8,500 DT</span>
-                            </div>
-                        </div>
+                <div class="menu-toolbar">
+                    <div class="menu-filters" aria-label="Filtrer le catalogue">
+                        <button class="filter-chip" type="button" data-filter="all" aria-pressed="true">Tout voir</button>
+                        <button class="filter-chip" type="button" data-filter="cafe" aria-pressed="false">Cafés</button>
+                        <button class="filter-chip" type="button" data-filter="patisserie" aria-pressed="false">Gâteaux &amp; pâtisseries</button>
+                        <button class="filter-chip" type="button" data-filter="glace" aria-pressed="false">Glaces</button>
+                        <button class="filter-chip" type="button" data-filter="jus" aria-pressed="false">Jus Bariolo</button>
                     </div>
+                    <label class="menu-search">
+                        <span class="visually-hidden">Rechercher un produit</span>
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                        <input type="search" placeholder="Rechercher une douceur…" data-menu-search autocomplete="off">
+                    </label>
+                </div>
 
-                    <!-- Produit 6 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/espresso.jpg" alt="Cafe turc">
-                        </div>
-                        <div class="item-info">
-                            <h3>Cafe turc - 250 g</h3>
-                            <p>Moulu fin, pour retrouver le gout du cafe turc.</p>
-                            <div class="item-price">
-                                <span class="price">8,500 DT</span>
-                            </div>
-                        </div>
+                <div class="menu-category-header">
+                    <div>
+                        <h2>La sélection du jour</h2>
+                        <p>Photographies illustratives réelles. Aucun produit n'est présenté comme une photo du comptoir BRÉVANO.</p>
                     </div>
+                    <span class="result-count" data-result-count>12 produits affichés</span>
+                </div>
 
-                    <!-- Produit 7 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/cafe.jpg" alt="Cafe Arabica">
+                <div class="product-grid" data-menu-grid>
+                    <article class="product-card" data-menu-card data-category="cafe">
+                        <div class="product-media">
+                            <img src="../assets/cafe.jpg" alt="Grains et préparation de café" loading="lazy">
+                            <span class="product-tag">Repère converti en CAD</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="pur-arabica" data-product-name="Café Pur Arabica" data-product-category="Café conditionné" data-product-price="1.95" data-product-unit="/ 100 g" data-product-image="assets/cafe.jpg" data-product-description="Repère de café Pur Arabica converti d'un tarif tunisien historique à 1,95 $ CA pour 100 g. Montant de démonstration, à confirmer avant achat." aria-label="Voir le café Pur Arabica">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
                         </div>
-                        <div class="item-info">
-                            <h3>Cafe Arabica - 250 g</h3>
-                            <p>Un cafe a choisir selon la preparation que vous aimez.</p>
-                            <div class="item-price">
-                                <span class="price">10,500 DT</span>
+                        <div class="product-body">
+                            <span class="product-kicker">Café conditionné</span>
+                            <h3>Pur Arabica</h3>
+                            <p>Une référence de café en vrac présentée avec son tarif public historique.</p>
+                            <div class="product-meta">
+                                <span class="product-price">1,95 $ CA<span>pour 100 g · indicatif</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="pur-arabica" data-product-name="Café Pur Arabica" data-product-category="Café conditionné" data-product-price="1.95" data-product-unit="/ 100 g" data-product-image="assets/cafe.jpg" aria-label="Ajouter le café Pur Arabica">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
                             </div>
                         </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="cafe">
+                        <div class="product-media">
+                            <img src="../assets/espresso.jpg" alt="Tasse d'espresso" loading="lazy">
+                            <span class="product-tag">Repère converti en CAD</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="premium-turc" data-product-name="Café Premium / Turc Premium" data-product-category="Café conditionné" data-product-price="1.72" data-product-unit="/ 100 g" data-product-image="assets/espresso.jpg" data-product-description="Repère Premium / Turc Premium converti d'un tarif tunisien historique à 1,72 $ CA pour 100 g. Montant de démonstration, à confirmer." aria-label="Voir le café Premium Turc Premium">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Café conditionné</span>
+                            <h3>Premium / Turc Premium</h3>
+                            <p>Une mouture de caractère, affichée avec une référence de prix publique datée.</p>
+                            <div class="product-meta">
+                                <span class="product-price">1,72 $ CA<span>pour 100 g · indicatif</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="premium-turc" data-product-name="Café Premium / Turc Premium" data-product-category="Café conditionné" data-product-price="1.72" data-product-unit="/ 100 g" data-product-image="assets/espresso.jpg" aria-label="Ajouter le café Premium Turc Premium">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="cafe">
+                        <div class="product-media">
+                            <img src="../assets/latte.jpg" alt="Boisson café avec lait" loading="lazy">
+                            <span class="product-tag">Repère converti en CAD</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="cafe-classique" data-product-name="Café Classique" data-product-category="Café conditionné" data-product-price="0.92" data-product-unit="/ 100 g" data-product-image="assets/latte.jpg" data-product-description="Repère Classique converti d'un tarif tunisien historique à 0,92 $ CA pour 100 g. Montant de démonstration, à confirmer." aria-label="Voir le café Classique">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Café conditionné</span>
+                            <h3>Classique</h3>
+                            <p>La référence café du quotidien, présentée avec la précision du tarif retrouvé.</p>
+                            <div class="product-meta">
+                                <span class="product-price">0,92 $ CA<span>pour 100 g · indicatif</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="cafe-classique" data-product-name="Café Classique" data-product-category="Café conditionné" data-product-price="0.92" data-product-unit="/ 100 g" data-product-image="assets/latte.jpg" aria-label="Ajouter le café Classique">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="patisserie">
+                        <div class="product-media">
+                            <img src="../assets/images/gateau-chocolat-fraises.jpg" alt="Part de gâteau au chocolat avec fraise" loading="lazy">
+                            <span class="product-tag">Photo réelle</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="gateau-chocolat-fraise" data-product-name="Gâteau chocolat & fraise" data-product-category="Gâteau" data-product-image="assets/images/gateau-chocolat-fraises.jpg" data-product-description="Gâteau au chocolat nappé de coulis et décoré de fraise. Photo illustrative réelle ; recette, format, prix et disponibilité à confirmer." aria-label="Voir le gâteau chocolat fraise">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Gâteau</span>
+                            <h3>Chocolat &amp; fraise</h3>
+                            <p>Un contraste généreux entre chocolat, nappage brillant et fruit frais.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Appeler pour confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="gateau-chocolat-fraise" data-product-name="Gâteau chocolat & fraise" data-product-category="Gâteau" data-product-image="assets/images/gateau-chocolat-fraises.jpg" aria-label="Ajouter le gâteau chocolat fraise">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="patisserie">
+                        <div class="product-media">
+                            <img src="../assets/images/gateau-chocolat-fruits.jpg" alt="Entremets chocolat et fruits rouges" loading="lazy">
+                            <span class="product-tag">Photo réelle</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="entremets-chocolat-fruits" data-product-name="Entremets chocolat & fruits" data-product-category="Gâteau" data-product-image="assets/images/gateau-chocolat-fruits.jpg" data-product-description="Entremets au chocolat, crème et fruits rouges. Photo illustrative réelle ; prix et disponibilité à confirmer." aria-label="Voir l'entremets chocolat fruits">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Gâteau</span>
+                            <h3>Entremets chocolat &amp; fruits</h3>
+                            <p>Une assiette gourmande à la crème légère, aux fruits et au chocolat.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Appeler pour confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="entremets-chocolat-fruits" data-product-name="Entremets chocolat & fruits" data-product-category="Gâteau" data-product-image="assets/images/gateau-chocolat-fruits.jpg" aria-label="Ajouter l'entremets chocolat fruits">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="patisserie">
+                        <div class="product-media">
+                            <img src="../assets/images/tiramisu.jpg" alt="Tiramisu crémeux en verrine" loading="lazy">
+                            <span class="product-tag">Photo réelle</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="tiramisu-verrine" data-product-name="Tiramisu verrine" data-product-category="Dessert" data-product-image="assets/images/tiramisu.jpg" data-product-description="Une verrine de tiramisu avec plusieurs couches crémeuses. Photo illustrative réelle ; prix et disponibilité à confirmer." aria-label="Voir le tiramisu verrine">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Dessert</span>
+                            <h3>Tiramisu verrine</h3>
+                            <p>Des couches aériennes servies en verrine pour une pause très gourmande.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Disponibilité à confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="tiramisu-verrine" data-product-name="Tiramisu verrine" data-product-category="Dessert" data-product-image="assets/images/tiramisu.jpg" aria-label="Ajouter le tiramisu verrine">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="patisserie">
+                        <div class="product-media">
+                            <img src="../assets/images/cheesecake-fraises.jpg" alt="Cheesecake aux fraises" loading="lazy">
+                            <span class="product-tag">Photo réelle</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="cheesecake-fraise" data-product-name="Cheesecake aux fraises" data-product-category="Gâteau" data-product-image="assets/images/cheesecake-fraises.jpg" data-product-description="Cheesecake nappé de fraises. Photo illustrative réelle ; recette, portion, prix et disponibilité à confirmer." aria-label="Voir le cheesecake aux fraises">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Gâteau</span>
+                            <h3>Cheesecake aux fraises</h3>
+                            <p>Une base biscuitée, une crème douce et un nappage fruité très visuel.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Appeler pour confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="cheesecake-fraise" data-product-name="Cheesecake aux fraises" data-product-category="Gâteau" data-product-image="assets/images/cheesecake-fraises.jpg" aria-label="Ajouter le cheesecake aux fraises">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="patisserie">
+                        <div class="product-media">
+                            <img src="../assets/images/millefeuille.jpg" alt="Mille-feuille feuilleté à la crème" loading="lazy">
+                            <span class="product-tag">Nouveau</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="millefeuille" data-product-name="Mille-feuille" data-product-category="Pâtisserie" data-product-image="assets/images/millefeuille.jpg" data-product-description="Feuilletage croustillant, crème onctueuse et finition délicate. Photo d'illustration réelle ; recette, format, prix et disponibilité à confirmer." aria-label="Voir le mille-feuille">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Pâtisserie</span>
+                            <h3>Mille-feuille</h3>
+                            <p>Pâte feuilletée, crème généreuse et une texture croustillante très nette.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Appeler pour confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="millefeuille" data-product-name="Mille-feuille" data-product-category="Pâtisserie" data-product-image="assets/images/millefeuille.jpg" aria-label="Ajouter le mille-feuille">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="patisserie">
+                        <div class="product-media">
+                            <img src="../assets/images/viennoiseries.jpg" alt="Croissants et viennoiseries dorés" loading="lazy">
+                            <span class="product-tag">Photo réelle</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="viennoiseries" data-product-name="Viennoiseries dorées" data-product-category="Viennoiserie" data-product-image="assets/images/viennoiseries.jpg" data-product-description="Croissants et viennoiseries dorées. Photo illustrative réelle ; assortiment, prix et disponibilité à confirmer." aria-label="Voir les viennoiseries">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Viennoiserie</span>
+                            <h3>Viennoiseries dorées</h3>
+                            <p>Croissants et petits feuilletés pour accompagner le café du matin.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Assortiment à confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="viennoiseries" data-product-name="Viennoiseries dorées" data-product-category="Viennoiserie" data-product-image="assets/images/viennoiseries.jpg" aria-label="Ajouter les viennoiseries">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="glace">
+                        <div class="product-media">
+                            <img src="../assets/images/glace-vanille.jpg" alt="Cornet de glace à la vanille" loading="lazy">
+                            <span class="product-tag">Nouveau</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="glace-vanille" data-product-name="Glace vanille" data-product-category="Glace" data-product-image="assets/images/glace-vanille.jpg" data-product-description="Cornet de glace à la vanille. Photo illustrative réelle ; parfums, format, prix et disponibilité à confirmer." aria-label="Voir la glace vanille">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Glace</span>
+                            <h3>Glace vanille</h3>
+                            <p>Une glace en cornet pour ajouter une note fraîche à la pause.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Prix $ CA à confirmer<span>Parfums à confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="glace-vanille" data-product-name="Glace vanille" data-product-category="Glace" data-product-image="assets/images/glace-vanille.jpg" aria-label="Ajouter la glace vanille">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="jus">
+                        <div class="product-media">
+                            <img src="../assets/images/jus-orange-frais.jpg" alt="Boisson fraîche aux agrumes, photo d'illustration" loading="lazy">
+                            <span class="product-tag">Référence Bariolo</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="jus-frais-bariolo" data-product-name="Jus frais — inspiration Bariolo" data-product-category="Jus frais" data-product-image="assets/images/jus-orange-frais.jpg" data-product-description="Bariolo Juices est un bar à jus tunisien documenté à Tunisia Mall, Lac 2. Cette photo est une illustration réelle, sans logo Bariolo ; disponibilité chez BRÉVANO et tarif à confirmer." aria-label="Voir l'inspiration jus Bariolo">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Jus frais · inspiration</span>
+                            <h3>Jus de fruits Bariolo</h3>
+                            <p>Une référence tunisienne de jus frais préparés minute, repérée à Tunisia Mall.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Pas un produit garanti ici<span>Partenariat à confirmer</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="jus-frais-bariolo" data-product-name="Jus frais — inspiration Bariolo" data-product-category="Jus frais" data-product-image="assets/images/jus-orange-frais.jpg" aria-label="Ajouter une demande de jus frais inspiré Bariolo">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-menu-card data-category="jus">
+                        <div class="product-media">
+                            <img src="../assets/images/smoothie-bariolo-inspiration.jpg" alt="Smoothie banane avec granola, photo d'illustration" loading="lazy">
+                            <span class="product-tag">Référence Bariolo</span>
+                            <button class="quick-view" type="button" data-quick-view data-product-id="smoothie-bariolo" data-product-name="Smoothie — inspiration Bariolo" data-product-category="Smoothie" data-product-image="assets/images/smoothie-bariolo-inspiration.jpg" data-product-description="La marque tunisienne Bariolo communique aussi sur ses smoothies et milk-shakes. Cette photo n'est pas une photo officielle Bariolo ; disponibilité et prix BRÉVANO à confirmer." aria-label="Voir le smoothie inspiré Bariolo">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </button>
+                        </div>
+                        <div class="product-body">
+                            <span class="product-kicker">Smoothie · inspiration</span>
+                            <h3>Smoothie Bananamoon</h3>
+                            <p>Bariolo décrit ce mélange autour de banane, dattes, fruits secs, miel et lait.</p>
+                            <div class="product-meta">
+                                <span class="product-price unknown">Pas un produit garanti ici<span>Demande spéciale</span></span>
+                                <button class="add-button" type="button" data-add-product data-product-id="smoothie-bariolo" data-product-name="Smoothie — inspiration Bariolo" data-product-category="Smoothie" data-product-image="assets/images/smoothie-bariolo-inspiration.jpg" aria-label="Ajouter une demande de smoothie inspiré Bariolo">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="menu-empty" data-menu-empty hidden>
+                    <h2>Aucun produit trouvé</h2>
+                    <p>Essayez un autre mot-clé ou affichez de nouveau tout le catalogue.</p>
+                    <button class="button button-outline" type="button" data-clear-search>Réinitialiser la recherche</button>
+                </div>
+
+                <div class="price-explanation">
+                    <span class="price-explanation-icon">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4 7v5c0 4.8 3.4 7.8 8 9 4.6-1.2 8-4.2 8-9V7l-8-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.5 12 2.2 2.2 4.8-4.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                    <div>
+                        <h3>Pourquoi certains prix sont « à confirmer » ?</h3>
+                        <p>Les prix pâtisserie et glace restent à confirmer. Pour les jus Bariolo, le budget moyen public d'environ 8 TND devient environ 3,72 $ CA au taux indicatif retenu, sans constituer le prix d'une boisson.</p>
+                    </div>
+                    <a class="button button-outline button-sm" href="contact.html">Voir les contacts</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-tint">
+            <div class="container">
+                <div class="project-note" data-reveal>
+                    <div>
+                        <span class="eyebrow">Repère Bariolo Tunisie</span>
+                        <h2>Une marque de jus frais à Lac 2.</h2>
+                    </div>
+                    <div>
+                        <p>Bariolo Juices est présenté publiquement comme un bar à jus de Tunisia Mall, avec des jus frais, smoothies et milk-shakes préparés sur place. Cette recherche n'établit aucun partenariat ni aucune disponibilité chez BRÉVANO.</p>
+                        <p>
+                            Sources consultées :
+                            <a class="text-link" href="https://www.kharjet.tn/food-drink/bariolo-juices/" target="_blank" rel="noreferrer">fiche Kharjet</a>
+                            et
+                            <a class="text-link" href="https://www.instagram.com/bariolo.tn/" target="_blank" rel="noreferrer">compte Bariolo Tunisie</a>.
+                        </p>
                     </div>
                 </div>
-            </section>
-
-            <!-- Viennoiseries -->
-            <section class="menu-category" id="douceurs">
-                <h2 class="category-title">Douceurs</h2>
-                <div class="menu-grid">
-                    <!-- Produit 9 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/viennoiserie.jpg" alt="Croissant">
-                        </div>
-                        <div class="item-info">
-                            <h3>Croissant au beurre</h3>
-                            <p>Feuillete et cuit sur place chaque matin</p>
-                            <div class="item-price">
-                                <span class="price">3,250 DT</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Produit 10 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/viennoiserie.jpg" alt="Muffin au chocolat">
-                        </div>
-                        <div class="item-info">
-                            <h3>Tiramisu</h3>
-                            <p>Un Tiramisu au chocolat et aux noisette</p>
-                            <div class="item-price">
-                                <span class="price">3,750 DT</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Produit 11 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/viennoiserie.jpg" alt="Brioche a la cannelle">
-                        </div>
-                        <div class="item-info">
-                            <h3>Brioche a la cannelle</h3>
-                            <p>Cuit sur place avec un glacage au fromage frais</p>
-                            <div class="item-price">
-                                <span class="price">4,500 DT</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Produit 12 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/viennoiserie.jpg" alt="Croissant aux amandes">
-                        </div>
-                        <div class="item-info">
-                            <h3>Croissant aux amandes</h3>
-                            <p>Garniture a la creme et aux amandes</p>
-                            <div class="item-price">
-                                <span class="price">4,250 DT</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Boissons speciales -->
-            <section class="menu-category" id="specialites">
-                <h2 class="category-title">Specialites tunisiennes</h2>
-                <div class="menu-grid">
-                    <!-- Produit 13 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/espresso.jpg" alt="Cafe turc">
-                        </div>
-                        <div class="item-info">
-                            <h3>Cafe turc</h3>
-                            <p>Un cafe court et intense, inspire des cafes traditionnels.</p>
-                            <div class="item-price">
-                                <span class="price">3,500 DT</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Produit 14 -->
-                    <div class="menu-item">
-                        <div class="item-image">
-                            <img src="../assets/latte.jpg" alt="Latte">
-                        </div>
-                        <div class="item-info">
-                            <h3>The a la menthe</h3>
-                            <p>Un the chaud a la menthe, a savourer tranquillement.</p>
-                            <div class="item-price">
-                                <span class="price">4,000 DT</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </div>
+            </div>
         </section>
     </main>
 
-    <!-- Pied de page -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <div class="logo">
-                        
-                        <h2>Cafe Ben Yedder</h2>
-                    </div>
-                    <p>Du bon cafe et un accueil chaleureux a Tunis.</p>
-                    
-                </div>
-                <div class="footer-section">
-                    <h3>Liens utiles</h3>
-                    <ul>
-                        <li><a href="../index.html">Accueil</a></li>
-                        <li><a href="about.html">A propos</a></li>
-                        <li><a href="menu.html">Menu</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Nous joindre</h3>
-                    <ul>
-                        <li> 12, rue El Jazira, Tunis</li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>A Tunis</h3>
-                    <p>Ouvert du lun au dim, de 07 h a 21 h.</p>
-                </div>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="../index.html">
+                    <span class="brand-mark" aria-hidden="true">BR</span>
+                    <span><span class="brand-name">BRÉVANO</span><span class="brand-note">Café &amp; douceurs</span></span>
+                </a>
+                <p>Un concept web indépendant, inspiré de Montréal, de la culture café tunisienne et d'une carte en dollars canadiens.</p>
             </div>
-            <div class="footer-bottom">
-                <p>2027 Cafe Ben Yedder. Site cree pour le cafe.</p>
+            <div>
+                <h2 class="footer-title">Explorer</h2>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="about.html">Notre histoire</a></li>
+                    <li><a href="menu.html">Cafés &amp; douceurs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="footer-title">La boutique</h2>
+                <ul class="footer-links">
+                    <li><span>Vieux-Montréal, Québec</span></li>
+                    <li><a href="tel:+15145550188">+1 514 555-0188</a></li>
+                    <li><span>bonjour@brevano.example · démo</span></li>
+                    <li><span>Lun–sam : 07 h–22 h · démo</span></li>
+                    <li><span>Dimanche : 08 h–22 h · démo</span></li>
+                </ul>
+            </div>
+            <div class="footer-cta">
+                <h2 class="footer-title">Avant votre visite</h2>
+                <p>Les prix et disponibilités se confirment directement auprès de la boutique concernée.</p>
+                <a class="button button-primary button-sm" href="tel:+15145550188">Appeler la boutique</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span data-year></span> Projet web réalisé par Khaled Abidi. Site de démonstration, non officiel.</p>
+            <div class="footer-bottom-links">
+                <a href="credits.html">Crédits photos</a>
+                <a href="credits.html">Sources du projet</a>
             </div>
         </div>
     </footer>
