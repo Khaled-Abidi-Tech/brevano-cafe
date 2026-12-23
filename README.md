@@ -2,6 +2,8 @@
 
 Projet HTML, CSS et JavaScript responsive réalisé par Khaled Abidi à partir de l'archive fournie.
 
+**[Démo en ligne / Live demo](https://khaled-abidi-tech.github.io/brevano-cafe/)** · Concept fictif / Fictional concept
+
 ## Lancer le site
 
 ```bash
