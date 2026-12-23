@@ -34,3 +34,11 @@ Les photographies ajoutées sont réelles, avec source, auteur et licence listé
 ## Limites
 
 Il s'agit d'un site statique de démonstration. L'adresse, le téléphone, l'adresse courriel et les horaires BRÉVANO sont fictifs. Aucun formulaire n'envoie de données vers un serveur. La sélection n'est pas une commande validée.
+
+## English overview
+
+Responsive front-end café concept demonstrating accessible mobile navigation, catalogue filtering, detail dialogs and local selection persistence. No real payment processing.
+
+## Portfolio professionnel / Developer portfolio
+
+[Case studies · Études de cas](https://khaled-abidi-tech.github.io/#projects)
